@@ -1,0 +1,9 @@
+[package]
+name = "olm-smoother"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+smoother-core = { path = "../smoother-core" }
+image = { version = "0.25", default-features = false, features = ["png"] }
+clap = { version = "4", features = ["derive"] }

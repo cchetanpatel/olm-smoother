@@ -1,0 +1,11 @@
+[package]
+name = "olm-krita"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+smoother-core = { path = "../smoother-core" }
+
+[lib]
+name = "olm_test"
+crate-type = ["cdylib"]

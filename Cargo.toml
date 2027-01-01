@@ -1,0 +1,7 @@
+[workspace]
+members = [
+    "smoother-core",
+    "krita-plugin",
+    "smoother-cli",
+]
+resolver = "3"

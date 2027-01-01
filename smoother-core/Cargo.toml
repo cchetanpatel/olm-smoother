@@ -1,0 +1,10 @@
+[package]
+name = "smoother-core"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+
+[lib]
+name = "smoother_core"
+path = "src/lib.rs"

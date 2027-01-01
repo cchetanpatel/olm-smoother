@@ -1,0 +1,28 @@
+# Rust build output
+/target/
+
+# Local build output (if crates are ever built independently)
+/smoother-core/target/
+/krita-plugin/target/
+/smoother-cli/target/
+
+# Compiled binaries
+*.exe
+*.dll
+*.pdb
+*.lib
+*.exp
+
+# Rust temporary files
+**/*.rs.bk
+
+# IDE and editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS-generated files
+Thumbs.db
+.DS_Store
+desktop.ini
