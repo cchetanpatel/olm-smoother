@@ -7,5 +7,5 @@ edition = "2024"
 smoother-core = { path = "../smoother-core" }
 
 [lib]
-name = "olm_test"
+name = "olm_smoother"
 crate-type = ["cdylib"]
